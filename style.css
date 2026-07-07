@@ -2,8 +2,8 @@
   --cor-fundo: #01080E;
   --cor-principal: #101225;
   --cor-secundaria: #1d2783;
-  --cor-destaque: #16c2e0;
-  --cor-texto: #D7F9FF;
+  --cor-destaque: #e01699;
+  --cor-texto: #ffd7f6;
 }
 body {
   background-color: var(--cor-fundo);
