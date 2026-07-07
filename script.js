@@ -6,70 +6,70 @@ const textoResultado = document.querySelector(".texto-resultado");
 
 const perguntas = [
     {
-        enunciado: "Assim que saiu da escola você se depara com uma nova tecnologia, um chat que consegue responder todas as dúvidas que uma pessoa pode ter, ele também gera imagens e áudios hiper-realistas. Qual o primeiro pensamento?",
+        enunciado: "O Chapéu Seletor analisa não apenas suas habilidades, mas o que você mais valoriza em seu âmago. Se você estivesse diante dele no Grande Salão, qual sussurro em sua mente ditaria o seu destino?",
         alternativas: [
             {
-                texto: "Isso é assustador!",
-                afirmacao: "No início ficou com medo do que essa tecnologia pode fazer. "
+                texto: "O desejo inabalável de provar seu valor através da coragem, da lealdade aos amigos e do pioneirismo em frentes de batalha.",
+                afirmacao: "Guiado pelo ímpeto corajoso e pela lealdade inabalável que definem os verdadeiros heróis,"
             },
             {
-                texto: "Isso é maravilhoso!",
-                afirmacao: "Quis saber como usar IA no seu dia a dia."
+                texto: "A busca estratégica pelo conhecimento profundo, pelo refinamento da ambição e pelo domínio de segredos antigos.",
+                afirmacao: "Conectado à busca incessante por sabedoria e ao refinamento estratégico das mentes ambiciosas,"
             }
         ]
     },
     {
-        enunciado: "Com a descoberta desta tecnologia, chamada Inteligência Artificial, uma professora de tecnologia da escola decidiu fazer uma sequência de aulas sobre esta tecnologia. No fim de uma aula ela pede que você escreva um trabalho sobre o uso de IA em sala de aula. Qual atitude você toma?",
+        enunciado: "O Ministério da Magia possui diversos departamentos, e Hogwarts oferece ramificações complexas. Qual área das artes mágicas faz seus olhos brilharem mais intensamente?",
         alternativas: [
             {
-                texto: "Utiliza uma ferramenta de busca na internet que utiliza IA para que ela ajude a encontrar informações relevantes para o trabalho e explique numa linguagem que facilite o entendimento.",
-                afirmacao: "Conseguiu utilizar a IA para buscar informações úteis."
+                texto: "Os feitiços de Defesa Contra as Artes das Trevas e os duelos, focando na proteção do mundo bruxo e na ação prática.",
+                afirmacao: "você demonstra profunda aptidão para a magia combativa e para a defesa ativa contra as forças ocultas,"
             },
             {
-                texto: "Escreve o trabalho com base nas conversas que teve com colegas, algumas pesquisas na internet e conhecimentos próprios sobre o tema.",
-                afirmacao: "Sentiu mais facilidade em utilizar seus próprios recursos para escrever seu trabalho."
+                texto: "O estudo silencioso de Poções complexas, Alquimia e a decifração de runas antigas nos confins da biblioteca.",
+                afirmacao: "você valoriza a precisão milimétrica da alquimia teórica e a imersão nos mistérios acadêmicos do mundo bruxo,"
             }
         ]
     },
     {
-        enunciado: "Após a elaboração do trabalho escrito, a professora realizou um debate entre a turma para entender como foi realizada a pesquisa e escrita. Nessa conversa também foi levantado um ponto muito importante: como a IA impacta o trabalho do futuro. Nesse debate, como você se posiciona?",
+        enunciado: "Quando o Ministério da Magia se nega a ver a verdade e tenta controlar Hogwarts com burocracia, qual é a sua reação natural de resistência?",
         alternativas: [
             {
-                texto: "Defende a ideia de que a IA pode criar novas oportunidades de emprego e melhorar habilidades humanas.",
-                afirmacao: "Vem impulsionando a inovação na área de IA e luta para abrir novos caminhos profissionais com IA."
+                texto: "Unir-se a uma organização clandestina de estudantes (como a Armada de Dumbledore) para aprender a lutar pelas próprias mãos e desafiar as regras vigentes.",
+                afirmacao: "ao mesmo tempo em que apoia a rebeldia legítima das alianças clandestinas contra a opressão institucional,"
             },
             {
-                texto: "Me preocupo com as pessoas que perderão seus empregos para máquinas e defendem a importância de proteger os trabalhadores.",
-                afirmacao: "Sua preocupação com as pessoas motivou a criar um grupo de estudos entre trabalhadores para discutir meios de utilização de IA de forma ética."
+                texto: "Agir pelas sombras da lei, utilizando a diplomacia, a influência de famílias influentes e o sistema político para mudar as engrenagens por dentro.",
+                afirmacao: "ao mesmo tempo em que defende a sutil diplomacia de bastidores e o uso inteligente da influência política,"
             }
         ]
     },
     {
-        enunciado: "Ao final da discussão, você precisou criar uma imagem no computador que representasse o que pensa sobre IA. E agora?",
+        enunciado: "O Conto dos Três Irmãos apresenta as Relíquias da Morte. Se você pudesse herdar e dominar apenas um desses artefatos lendários, qual seria a sua escolha?",
         alternativas: [
             {
-                texto: "Criar uma imagem utilizando uma plataforma de design como o Paint.",
-                afirmacao: "Notou também que muitas pessoas não sabem ainda utilizar as ferramentas tradicionais e decidiu compartilhar seus conhecimentos de design utilizando ferramentas de pintura digital para iniciantes."
+                texto: "A Capa da Invisibilidade, valorizando a prudência, a sobrevivência e a habilidade de passar despercebido pelo perigo.",
+                afirmacao: "revelando uma forte identificação com a prudência estratégica e com a arte de agir sob o manto do segredo,"
             },
             {
-                texto: "Criar uma imagem utilizando um gerador de imagem de IA.",
-                afirmacao: "Acelerou o processo de criação de trabalhos utilizando geradores de imagem e agora consegue ensinar pessoas que sentem dificuldades em desenhar manualmente como utilizar também!"
+                texto: "A Varinha das Varinhas ou a Pedra da Ressurreição, abraçando o peso do poder absoluto ou a conexão emocional com o passado.",
+                afirmacao: "revelando um alinhamento claro com o desejo de transcendência e com o domínio sobre as forças da vida e da morte,"
             }
         ]
     },
     {
-        enunciado: "Você tem um trabalho em grupo de biologia para entregar na semana seguinte, o andamento do trabalho está um pouco atrasado e uma pessoa do seu grupo decidiu fazer com ajuda da IA. O problema é que o trabalho está totalmente igual ao do chat. O que você faz? ",
+        enunciado: "Décadas após a Segunda Guerra Bruxa, o mundo mágico enfrenta a integração com a tecnologia trouxa e o surgimento de novas correntes de pensamento. Como você enxerga o futuro da comunidade mágica?",
         alternativas: [
             {
-                texto: "Escrever comandos para o chat é uma forma de contribuir com o trabalho, por isso não é um problema utilizar o texto inteiro.",
-                afirmacao: "Infelizmente passou a utilizar a IA para fazer todas suas tarefas e agora se sente dependente da IA para tudo."
+                texto: "A magia deve evoluir, quebrando o Estatuto de Sigilo gradativamente e se modernizando ao abraçar o novo século.",
+                afirmacao: "o que te consagra como um bruxo visionário da nova era, pronto para liderar a união e a evolução da sociedade mágica no mundo contemporâneo."
             },
             {
-                texto: "O chat pode ser uma tecnologia muito avançada, mas é preciso manter a atenção pois toda máquina erra, por isso revisar o trabalho e contribuir com as perspectivas pessoais é essencial.",
-                afirmacao: "Percebeu que toda IA reproduz orientações baseadas na empresa que programou e muito do que o chat escrevia não refletia o que pensava e por isso sabe que os textos gerados pela IA devem servir como auxílio e não resultado final. "
+                texto: "As antigas tradições bruxas e o isolamento do mundo trouxa devem ser rigidamente preservados para manter a pureza e a segurança da nossa história.",
+                afirmacao: "o que te define como um guardião imortal das tradições ancestrais, encarregado de proteger os segredos sagrados de Hogwarts contra as influências do mundo exterior."
             }
         ]
-    },
+    }
 ];
 
 
